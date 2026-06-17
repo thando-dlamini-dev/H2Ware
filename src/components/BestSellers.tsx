@@ -53,7 +53,7 @@ const BestSellers = () => {
             starRating: 5,
             type: "Drink Bottle",
             description: "",
-            imgUrl: "public/bottle1.png",
+            imgUrl: "/bottle1.png",
             colours: [
                 "bg-purple-200",
                 "bg-neutral-300",

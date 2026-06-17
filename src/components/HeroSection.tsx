@@ -25,7 +25,7 @@ const HeroSection = () => {
 
                 </motion.div>
                 <motion.div className="w-full lg:w-2/3 lg:mr-0 h-full flex items-center justify-center gap-10">
-                    <motion.img className="h-full" src="public/Bottles2.png" alt=""/>
+                    <motion.img className="h-full" src="/Bottles2.png" alt=""/>
                 </motion.div>
         </section>
     )

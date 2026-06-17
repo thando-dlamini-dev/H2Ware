@@ -44,7 +44,7 @@ const Navbar = () => {
                 {links.map((link) => <Link to={link.url} className="" key={link.name}>{link.name}</Link>)}
             </div>
             <Link onClick={() => setNavClosed(true)} to="/" className={`w-1/4 lg:w-fit ${!navClosed && "hidden"} lg:h-4/5 lg:flex justify-center gap-1 text-2xl text-white`}>
-                <img src="public/img_1.png" className="h-full relative" alt=""/>
+                <img src="/img_1.png" className="h-full relative" alt=""/>
             </Link>
 
             <BiMenu onClick={() => setNavClosed(!navClosed)} className={`lg:hidden ${!navClosed && "hidden"} cursor-pointer hover:scale-125 transition-all duration-300 ease-in-out text-white text-4xl absolute right-4 top-5`}/>
