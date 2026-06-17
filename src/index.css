@@ -2,27 +2,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-accent: #e8d8bd;
-  --color-background: #c9c9c9;
-}
-
-@theme {
   --animate-infinite-scroll: infinite-scroll 25s linear infinite;
   @keyframes infinite-scroll {
     from { transform: translateX(0); }
     to { transform: translateX(-100%); }
   }
-}
-
-
-@font-face{
-  font-family: "Geist-Mono-Bold";
-  src: url('src/assets/fonts/GeistMono-Bold.ttf');
-}
-
-@font-face{
-  font-family: "Geist-Mono-Regular";
-  src: url('src/assets/fonts/GeistMono-Regular.ttf');
 }
 
 body{

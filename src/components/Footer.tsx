@@ -1,9 +1,6 @@
 import {CgFacebook, CgInstagram, CgTwitter, CgYoutube} from "react-icons/cg";
-import {GrTiktok} from "react-icons/gr";
 import {BiLogoTiktok, BiPhone} from "react-icons/bi";
 import { Link } from "react-router-dom";
-import {useState} from "react";
-import {FcBusinessContact} from "react-icons/fc";
 
 const Footer = () => {
     interface Link {
@@ -15,8 +12,6 @@ const Footer = () => {
         title: string;
         links: Link[]
     }
-
-    const [email, setEmail] = useState("");
 
     const linkCategories: LinkCategories[] = [
         {
@@ -128,7 +123,7 @@ const Footer = () => {
                         <div className="w-full h-fit flex items-center justify-between gap-5">
                             <input placeholder="Enter your email address"
                                    className="bg-white text-black w-2/3 pl-4 rounded-lg h-10 my-5"
-                                   onChange={(e) => setEmail(e.target.value)} type="email"/>
+                                   type="email"/>
                             <button className="w-1/3 h-10 text-white flex items-center justify-center gap-2  bg-neutral-700 rounded-lg">
                                 Sign Up
                                 <BiPhone className=""/>
